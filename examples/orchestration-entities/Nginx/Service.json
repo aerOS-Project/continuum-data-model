@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:Service:02",
+  "type": "Service",
+  "name": {
+    "type": "Property",
+    "value": "Nginx deployment"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Nginx deployment for development purposes"
+  }
+}

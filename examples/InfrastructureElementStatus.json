@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:InfrastructureElementStatus:Ready",
+  "type": "InfrastructureElementStatus",
+  "name": {
+    "type": "Property",
+    "value": "Ready"
+  },
+  "description": {
+    "type": "Property",
+    "value": "A ready status means that the IE is running properly and its ready for running new workloads"
+  }
+}

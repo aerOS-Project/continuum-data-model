@@ -1,0 +1,8 @@
+{
+  "id": "urn:ngsi-ld:Service:11:Component:01:InfrastructureElementRequirements",
+  "type": "ServiceComponent",
+  "infrastructureElement": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:InfrastructureElement:015"
+  }
+}

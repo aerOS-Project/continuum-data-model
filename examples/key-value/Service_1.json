@@ -1,0 +1,9 @@
+{
+  "id": "urn:ngsi-ld:Service:01",
+  "type": "Service",
+  "serviceName": "Wordpress deployment 1",
+  "serviceType": "urn:ngsi-ld:ServiceType:Wordpress",
+  "actionType": "FINISHED",
+  "hasOverlay": true,
+  "domainHandler": "urn:ngsi-ld:Domain:Production"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "urn:ngsi-ld:InfrastructureElement:Production:00155dc09474",
+  "type": "InfrastructureElement",
+  "domain": "urn:ngsi-ld:Domain:Production",
+  "hostname": "continuum-worker-1",
+  "internalIpAddress": "192.168.1.35",
+  "macAddress": "00:15:5d:c0:94:74",
+  "trustScore": 0.58,
+  "containerTechnology": "Kubernetes",
+  "lowLevelOrchestrator": "urn:ngsi-ld:LowLevelOrchestrator:Production:Kubernetes",
+  "cpuCores": 4,
+  "currentCpuUsage": 20,
+  "ramCapacity": 8192,
+  "availableRam": 5100,
+  "currentRamUsage": 3092,
+  "diskCapacity": 65536,
+  "availableDisk": 30585,
+  "currentDiskUsage": 34951,
+  "avgPowerConsumption": 100,
+  "currentPowerConsumption": 95,
+  "realTimeCapable": true,
+  "cpuArchitecture": "urn:ngsi-ld:CpuArchitecture:x64",
+  "operatingSystem": "urn:ngsi-ld:OperatingSystem:Linux",
+  "infrastructureElementTier": "urn:ngsi-ld:InfrastructureElementTier:Edge",
+  "infrastructureElementStatus": "urn:ngsi-ld:InfrastructureElementStatus:Ready",
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      -0.3411743020092746,
+      39.48103451588121
+    ]
+  }
+}
+

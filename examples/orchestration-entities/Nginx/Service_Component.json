@@ -1,0 +1,28 @@
+{
+  "id": "urn:ngsi-ld:Service:02:Component:01",
+  "type": "ServiceComponent",
+  "infrastructureElement": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:InfrastructureElement:001"
+  },
+  "service": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Service:02"
+  },
+  "serviceComponentStatus": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:ServiceComponentStatus:Running"
+  },
+  "infrastructureElementRequirements": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Service:02:Component:01:InfrastructureElementRequirements"
+  },
+  "containerImage": {
+    "type": "Property",
+    "value": "nginx"
+  },
+  "networkPorts": {
+    "type": "Relationship",
+    "object": ["urn:ngsi-ld:NetworkPort:03", "urn:ngsi-ld:NetworkPort:04"]
+  }
+}

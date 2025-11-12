@@ -1,0 +1,6 @@
+{
+  "id": "urn:ngsi-ld:Role:01",
+  "type": "Role",
+  "name": "System Administrator",
+  "description": "A System Administrator can perform multiple actions"
+}

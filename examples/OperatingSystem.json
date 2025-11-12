@@ -1,0 +1,8 @@
+{
+  "id": "urn:ngsi-ld:OperatingSystem:Linux",
+  "type": "OperatingSystem",
+  "name": {
+    "type": "Property",
+    "value": "Linux"
+  }
+}

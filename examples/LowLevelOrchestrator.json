@@ -1,0 +1,16 @@
+{
+  "id": "urn:ngsi-ld:LowLevelOrchestrator:01:Kubernetes",
+  "type": "LowLevelOrchestrator",
+  "description": {
+    "type": "Property",
+    "value": "LLO example of type Kubernetes"
+  },
+  "domain": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Domain:01"
+  },
+  "orchestrationType": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:OrchestrationType:Kubernetes"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:DomainStatus:Preliminar",
+  "type": "DomainStatus",
+  "name": {
+    "type": "Property",
+    "value": "Preliminar"
+  },
+  "description": {
+    "type": "Property",
+    "value": "A preliminar status means that the domain is not aerOS compliant yet"
+  }
+}

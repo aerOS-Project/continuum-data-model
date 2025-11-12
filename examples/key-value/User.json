@@ -1,0 +1,6 @@
+{
+  "id": "urn:ngsi-ld:User:01",
+  "type": "User",
+  "name": "System Administrator",
+  "role": "SysAdmin"
+}

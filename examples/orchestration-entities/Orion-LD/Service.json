@@ -1,0 +1,16 @@
+{
+  "id": "urn:ngsi-ld:Service:11",
+  "type": "Service",
+  "name": {
+    "type": "Property",
+    "value": "Orion-LD deployment"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Orion-LD deployment for development purposes"
+  },
+  "serviceType": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:ServiceType:Orion-LD"
+  }
+}

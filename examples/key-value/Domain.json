@@ -1,0 +1,13 @@
+{
+  "id": "urn:ngsi-ld:Domain:01",
+  "type": "Domain",
+  "description": "this is the first example domain from UPV",
+  "publicUrl": "https://domain-1.aeros-project.eu",
+  "owner": [
+    "urn:ngsi-ld:Organization:01",
+    "urn:ngsi-ld:Organization:02"
+  ],
+  "isEntrypoint": true,
+  "domainStatus": "Preliminar",
+  "publicKey": "k8hAPelai4z1wBfyJO5cDUJutyuW10kOh5ezeh7p7SE="
+}

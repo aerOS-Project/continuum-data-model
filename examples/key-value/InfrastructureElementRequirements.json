@@ -1,0 +1,34 @@
+{
+  "id": "urn:ngsi-ld:Service:01:Component:01:InfrastructureElementRequirements",
+  "type": "InfrastructureElementRequirements",
+  "infrastructureElement": "urn:ngsi-ld:InfrastructureElement:001",
+  "requiredCpuUsage": 20,
+  "requiredRam": 4096,
+  "cpuArchitecture": "urn:ngsi-ld:CpuArchitecture:x64",
+  "realTimeCapable": true,
+  "greenEnergyRatio": 0.75,
+  "energyEfficiencyRatio": 0.8,
+  "area": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -0.3411743020092746,
+          39.48103451588121
+        ],
+        [
+          -0.3411743020092746,
+          39.4103451588121
+        ],
+        [
+          -0.3411743020092746,
+          39.48103451588121
+        ],
+        [
+          -0.3411743020092746,
+          39.48103451588121
+        ]
+      ]
+    ]
+  }
+}

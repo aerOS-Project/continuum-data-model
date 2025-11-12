@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "publicUrl": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "array",
+      "items": [
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "isEntrypoint": {
+      "type": "boolean"
+    },
+    "domainStatus": {
+      "type": "string"
+    },
+    "publicKey": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "publicUrl",
+    "owner",
+    "isEntrypoint",
+    "domainStatus",
+    "publicKey"
+  ]
+}

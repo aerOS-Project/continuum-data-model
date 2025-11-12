@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "hostname": {
+      "type": "string"
+    },
+    "internalIpAddress": {
+      "type": "string"
+    },
+    "macAddress": {
+      "type": "string"
+    },
+    "trustScore": {
+      "type": "number"
+    },
+    "containerTechnology": {
+      "type": "string"
+    },
+    "lowLevelOrchestrator": {
+      "type": "string"
+    },
+    "cpuCores": {
+      "type": "integer"
+    },
+    "currentCpuUsage": {
+      "type": "integer"
+    },
+    "ramCapacity": {
+      "type": "integer"
+    },
+    "availableRam": {
+      "type": "integer"
+    },
+    "currentRamUsage": {
+      "type": "integer"
+    },
+    "diskCapacity": {
+      "type": "integer"
+    },
+    "availableDisk": {
+      "type": "integer"
+    },
+    "currentDiskUsage": {
+      "type": "integer"
+    },
+    "avgPowerConsumption": {
+      "type": "integer"
+    },
+    "currentPowerConsumption": {
+      "type": "integer"
+    },
+    "powerSource": {
+      "type": "string"
+    },
+    "energyEfficiencyRatio": {
+      "type": "number"
+    },
+    "realTimeCapable": {
+      "type": "boolean"
+    },
+    "cpuArchitecture": {
+      "type": "string"
+    },
+    "operatingSystem": {
+      "type": "string"
+    },
+    "infrastructureElementTier": {
+      "type": "string"
+    },
+    "infrastructureElementStatus": {
+      "type": "string"
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "coordinates": {
+          "type": "array",
+          "items": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "coordinates"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "domain",
+    "internalIpAddress",
+    "macAddress",
+    "lowLevelOrchestrator",
+    "cpuCores",
+    "currentCpuUsage",
+    "ramCapacity",
+    "availableRam",
+    "currentRamUsage",
+    "avgPowerConsumption",
+    "currentPowerConsumption",
+    "realTimeCapable",
+    "cpuArchitecture",
+    "infrastructureElementStatus"
+  ]
+}

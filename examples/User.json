@@ -1,0 +1,21 @@
+{
+  "id": "urn:ngsi-ld:User:01", // user ID from LDAP
+  "type": "User",
+  "givenName": {
+    "type": "Property",
+    "value": "Rafael"
+  },
+  "familyName": {
+    "type": "Property",
+    "value": "Vaño"
+  },
+  // a user can have more than a single role?
+  "role": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Role:01"
+  },
+  "organization": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:01"
+  }
+}

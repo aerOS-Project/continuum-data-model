@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "orchestrationType": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "domain",
+    "orchestrationType"
+  ]
+}

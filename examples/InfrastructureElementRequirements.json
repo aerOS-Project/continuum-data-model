@@ -1,0 +1,67 @@
+{
+  "id": "urn:ngsi-ld:Service:01:Component:01:InfrastructureElementRequirements",
+  "type": "InfrastructureElementRequirements",
+  "infrastructureElement": { // only if an specific IE has been selected
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:InfrastructureElement:001"
+  },
+  "requiredCpuUsage": {
+    "type": "Property",
+    "value": 20
+  },
+  "requiredRam": {
+    "type": "Property",
+    "value": 4096
+  },
+  "cpuArchitecture": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:CpuArchitecture:x64"
+  },
+  "realTimeCapable": {
+    "type": "Property",
+    "value": true
+  },
+  "greenEnergyRatio": {
+    "type": "Property",
+    "value": 0.75
+  },
+  "energyEfficiencyRatio": {
+    "type": "Property",
+    "value": 0.8
+  },
+  "gpu": {
+    "type": "Property",
+    "value": true
+  },
+  "diskType": {
+    "type": "Property",
+    "value": "SSD"
+  },
+  "area": { // as a polygon?
+    "type": "GeoProperty",
+    "value": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -0.3411743020092746,
+            39.48103451588121
+          ],
+          [
+            -0.3411743020092746,
+            39.4103451588121
+          ],
+          [
+            -0.3411743020092746,
+            39.48103451588121
+          ],
+          [
+            -0.3411743020092746,
+            39.48103451588121
+          ]
+        ]
+      ]
+    }
+  }
+  // see TOSCA to map IE attrs with requirements attrs
+}

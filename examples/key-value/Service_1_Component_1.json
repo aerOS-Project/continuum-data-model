@@ -1,0 +1,47 @@
+{
+  "id": "urn:ngsi-ld:Service:01:Component:01",
+  "type": "ServiceComponent",
+  "infrastructureElement": "urn:ngsi-ld:InfrastructureElement:001",
+  "service": "urn:ngsi-ld:Service:01",
+  "serviceComponentStatus": "urn:ngsi-ld:ServiceComponentStatus:Starting",
+  "infrastructureElementRequirements": "urn:ngsi-ld:Service:01:Component:01:InfrastructureElementRequirements",
+  "sla": [
+    {
+      "key": "periodicity",
+      "value": 5
+    },
+    {
+      "key": "deadline",
+      "value": 8
+    }
+  ],
+  "containerImage": "fiware/orion-ld:1.5.1",
+  "cliArgs": [
+    {
+      "key": "-brokerId",
+      "value": "Domain01"
+    },
+    {
+      "key": "-forwarding",
+      "value": ""
+    }
+  ],
+  "envVars": [
+    {
+      "key": "BROKER_ID",
+      "value": "Domain01"
+    },
+    {
+      "key": "MONGO_URL",
+      "value": "http://mongo-svc:27017"
+    }
+  ],
+  "networkPorts": [
+    "urn:ngsi-ld:NetworkPort:01",
+    "urn:ngsi-ld:NetworkPort:02"
+  ],
+  "persistentStorage": [
+    "urn:ngsi-ld:PersistentStorage:001",
+    "urn:ngsi-ld:PersistentStorage:002"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "mountPath": {
+      "type": "string"
+    },
+    "hostPath": {
+      "type": "string"
+    },
+    "accessMode": {
+      "type": "string"
+    },
+    "size": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "mountPath",
+    "size"
+  ]
+}

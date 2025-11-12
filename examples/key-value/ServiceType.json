@@ -1,0 +1,8 @@
+{
+  "id": "urn:ngsi-ld:ServiceType:Wordpress",
+  "type": "ServiceType",
+  "name": "Wordpress",
+  "description": "WordPress is an open-source content management system (CMS). It's a popular tool for individuals without any coding experience who want to build websites and blogs",
+  "webPage": "A ready status means that the IE is running properly and its ready for running new workloads",
+  "license": "Apache-2.0"
+}

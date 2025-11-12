@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:ServiceComponentStatus:Starting",
+  "type": "ServiceComponentStatus",
+  "name": {
+    "type": "Property",
+    "value": "Starting"
+  },
+  "description": {
+    "type": "Property",
+    "value": "A Starting status means that the ServiceComponent it's starting"
+  }
+}

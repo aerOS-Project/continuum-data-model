@@ -1,0 +1,5 @@
+{
+  "id": "urn:ngsi-ld:OrchestrationType:Kubernetes",
+  "type": "OrchestrationType",
+  "name": "Kubernetes"
+}

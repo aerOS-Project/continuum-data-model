@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:Domain:01",
+  "type": "Domain",
+  "description": {
+    "type": "Property",
+    "value": "This is the first example domain from UPV"
+  },
+  "publicUrl": {
+    "type": "Property",
+    "value": "https://domain-1.aeros-project.eu"
+  },
+  // a Domain can have more than a single owner?
+  "owner": {
+    "type": "Relationship",
+    "object": [
+      "urn:ngsi-ld:Organization:01",
+      "urn:ngsi-ld:Organization:02"
+    ]
+  },
+  "isEntrypoint": {
+    "type": "Property",
+    "value": true
+  },
+  "domainStatus": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:DomainStatus:Preliminar"
+  },
+  "publicKey": {
+    "type": "Property",
+    "value": "k8hAPelai4z1wBfyJO5cDUJutyuW10kOh5ezeh7p7SE="
+  }
+}

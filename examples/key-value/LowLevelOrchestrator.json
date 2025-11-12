@@ -1,0 +1,6 @@
+{
+  "id": "urn:ngsi-ld:LowLevelOrchestrator:01:Kubernetes",
+  "type": "LowLevelOrchestrator",
+  "domain": "urn:ngsi-ld:Domain:01",
+  "orchestrationType": "urn:ngsi-ld:OrchestrationType:Kubernetes"
+}

@@ -1,0 +1,206 @@
+Table Domain {
+  id varchar [pk]
+  description varchar
+  publicUrl varchar
+  owner array [ref: < Organization.id]
+  isEntrypoint boolean
+  domainStatus varchar [ref: > DomainStatus.id]
+  publicKey varchar
+  federatorUrl varchar
+}
+
+Table DomainStatus {
+  id varchar [pk]
+  name varchar
+  description varchar
+}
+
+Table InfrastructureElement {
+  id varchar [pk]
+  domain varchar [ref: > Domain.id]
+  internalIpAddress varchar
+  macAddress varchar
+  hostname string
+  trustScore number
+  containerTechnology string
+  lowLevelOrchestrator varchar [ref: > LowLevelOrchestrator.id]
+  cpuCores number
+  cpuFreqMax number
+  currentCpuUsage number
+  ramCapacity number
+  availableRam number
+  currentRamUsage number
+  currentRamUsagePct number
+  gpu boolean
+  gpuMemory number
+  diskType varchar
+  diskCapacity number
+  availableDisk number
+  currentDiskUsage number
+  currentDiskUsagePct number
+  netSpeedUp number
+  netSpeedDown number
+  netTrafficUp float
+  netTrafficDown float
+  netLostPackages number
+  avgPowerConsumption float
+  currentPowerConsumption float
+  powerSource string [ref: > PowerSource.id]
+  energyEfficiencyRatio float
+  realTimeCapable boolean
+  cpuArchitecture varchar [ref: > CpuArchitecture.id]
+  operatingSystem varchar [ref: > OperatingSystem.id]
+  infrastructureElementTier varchar [ref: > InfrastructureElementTier.id]
+  infrastructureElementStatus varchar [ref: > InfrastructureElementStatus.id]
+  location geoproperty
+  // 1:N relationship to persistentstorages? Only if local storage in IE, not cloud-native
+  // TODO include links (to locally stored persistentstorages) to know if persistence is possible
+}
+
+Table CpuArchitecture {
+  id varchar [pk]
+  name varchar
+}
+
+Table OperatingSystem {
+  id varchar [pk]
+  name varchar
+}
+
+Table InfrastructureElementStatus {
+  id varchar [pk]
+  name varchar
+  description varchar
+}
+
+Table InfrastructureElementTier {
+  id varchar [pk]
+  name varchar
+  description varchar
+}
+
+Table LowLevelOrchestrator {
+  id varchar [pk]
+  domain varchar [ref: > Domain.id]
+  orchestrationType varchar [ref: > OrchestrationType.id]
+}
+
+Table OrchestrationType {
+  id varchar [pk]
+  name varchar
+}
+
+Table Organization {
+  id varchar [pk]
+  name varchar
+}
+
+Table User {
+  id varchar [pk]
+  givenName varchar
+  familyName varchar
+  role varchar [ref: > Role.id]
+  organization varchar [ref: > Organization.id]
+}
+
+Table Role {
+  id varchar [pk]
+  name varchar
+  description varchar
+}
+
+Table Service {
+  id varchar [pk]
+  name varchar
+  description varchar
+  serviceType varchar [ref: > ServiceType.id]
+  domainHandler varchar [ref: > Domain.id]
+  actionType varchar
+}
+
+Table ServiceType {
+  id varchar [pk]
+  name varchar
+  description varchar
+  webPage varchar
+  license varchar
+}
+
+Table ServiceComponent {
+  id varchar [pk]
+  infrastructureElement varchar [ref: > InfrastructureElement.id]
+  service varchar [ref: > Service.id]
+  serviceComponentStatus varchar [ref: > ServiceComponentStatus.id]
+  infrastructureElementRequirements object [ref: > InfrastructureElementRequirements.id]
+  // sla object
+  containerImage varchar
+  // TODO imageRegistry
+  // url, username, password varchar
+  cliArgs object
+  envVars object
+  exposeNetworkPorts bool
+  networkPorts array [ref: < NetworkPort.id]
+  internalSubnetIP ipaddr
+  persistentStorage array [ref: < PersistentStorage.id]
+  // avoidNetworking boolean
+}
+
+Table PersistentStorage {
+  id varchar [pk]
+  type string
+  mountPath string
+  hostPath string
+  accessMode string
+  size float
+  // TBD type of persistent storage (e.g. localpath, cloud, NFS, ...)
+}
+
+Table ServiceComponentStatus {
+  id varchar [pk]
+  name varchar
+  description varchar
+}
+
+Table InfrastructureElementRequirements {
+  id varchar [pk]
+  description varchar
+  infrastructureElement varchar [ref: > InfrastructureElement.id]
+  requiredCpuUsage number
+  requiredRam number
+  cpuArchitecture varchar [ref: > CpuArchitecture.id]
+  realTimeCapable boolean
+  area geoproperty
+  greenEnergyRatio float
+  energyEfficiencyRatio float
+  gpu boolean
+  diskType varchar
+  // TODO include requirements for persistentStorage
+}
+
+Table NetworkPort {
+  id varchar [pk]
+  name varchar
+  portNumber number
+  portProtocol varchar
+  // expose bool
+}
+
+Table NetworkLink {
+  linkFrom varchar [ref: > ServiceComponent.id]
+  linkTo varchar [ref: > ServiceComponent.id]
+  networkPort string [ref: > NetworkPort.id]
+  status varchar // create a NetworkLinkStatus and move to a relationship
+}
+
+Table PowerSource {
+  id varchar [pk]
+  description varchar
+  greenEnergyRatio float
+  currentPowerGeneratorPotential float
+  location geoproperty
+}
+
+// Table PredictedPowerGenerationPotential {
+//   timestamp timestamp
+//   power float
+// }

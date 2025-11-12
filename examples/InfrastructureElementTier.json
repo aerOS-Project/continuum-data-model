@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:InfrastructureElementTier:Edge",
+  "type": "InfrastructureElementTier",
+  "name": {
+    "type": "Property",
+    "value": "Edge"
+  },
+  "description": {
+    "type": "Property",
+    "value": "An Edge tier means that the IE is located in the edge zone of the continuum"
+  }
+}

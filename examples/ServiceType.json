@@ -1,0 +1,20 @@
+{
+  "id": "urn:ngsi-ld:ServiceType:Wordpress",
+  "type": "ServiceType",
+  "name": {
+    "type": "Property",
+    "value": "Wordpress"
+  },
+  "description": {
+    "type": "Property",
+    "value": "WordPress is an open-source content management system (CMS). It's a popular tool for individuals without any coding experience who want to build websites and blogs"
+  },
+  "webPage": {
+    "type": "Property",
+    "value": "https://wordpress.org"
+  },
+  "license": {
+    "type": "Property",
+    "value": "Apache-2.0"
+  }
+}

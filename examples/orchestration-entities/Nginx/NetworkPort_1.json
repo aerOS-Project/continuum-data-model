@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:NetworkPort:03",
+  "type": "NetworkPort",
+  "portNumber": {
+    "type": "Property",
+    "value": 80
+  },
+  "portProtocol": {
+    "type": "Property",
+    "value": "TCP"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "urn:ngsi-ld:NetworkLink:001",
+  "type": "NetworkLink",
+  "linkFrom": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Service:01:Component:01"
+  },
+  "linkTo": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Service:01:Component:02"
+  },
+  "networkPort": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:NetworkPort:01"
+  },
+  "status": {
+    "type": "Property",
+    "value": "Up"
+  }
+}

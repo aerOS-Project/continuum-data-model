@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:Role:01", // Role ID from Keycloak/LDAP
+  "type": "Role",
+  "name": {
+    "type": "Property",
+    "value": "System Administrator"
+  },
+  "description": {
+    "type": "Property",
+    "value": "A System Administrator can perform multiple actions"
+  }
+}

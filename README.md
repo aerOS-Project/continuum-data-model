@@ -5,10 +5,10 @@ Current version of the data model to describe the Cloud-Edge-IoT computing conti
 - **Schemas**: contains the JSON schemas of the proposed entities (in key-value format).
 
 ## Smart Data Models
-The content of this repository has been used to formally define the [ITinfrastructure](https://github.com/smart-data-models/incubated/tree/master/CROSSSECTOR/ITinfrastructure) (the name is still under discussion) data model inside the [Smart Data Models initiative](https://smartdatamodels.org/). This data model is currently in incubating stage.
+The data model in this repository has been officially accepted as a data model under the [Smart Data Models initiative](https://smartdatamodels.org/). It is available in the [dataModel.IT repository](https://github.com/smart-data-models/dataModel.IT).
 
 <p align="center">
-  <a href="https://github.com/smart-data-models/incubated/tree/master/CROSSSECTOR/ITinfrastructure" target="_blank">
+  <a href="https://github.com/smart-data-models/dataModel.IT" target="_blank">
     <img src="https://img.shields.io/badge/View%20on-GitHub-181717?logo=github&style=for-the-badge" alt="View on GitHub">
   </a>
 </p>
